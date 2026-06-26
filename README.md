@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🔍 RAG Intelligent Search
 
 > **Retrieval-Augmented Generation** · Semantic Search · Claude AI · ChromaDB · Streamlit
@@ -172,3 +173,6 @@ These are bonus points on your resume if you mention them in interviews.
 ## 📄 License
 
 MIT — Free for personal and commercial use.
+=======
+# rag-intelligent-search
+>>>>>>> 82300db30508255bbe8f9952aab5d25d01846349

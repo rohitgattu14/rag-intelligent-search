@@ -1,0 +1,91 @@
+Company Knowledge Base - Sample Document
+=========================================
+
+ABOUT OUR COMPANY
+-----------------
+TechCorp Solutions is a leading provider of enterprise software and cloud-based services.
+Founded in 2010, we have grown to serve over 5,000 businesses worldwide.
+Our headquarters are located in Hyderabad, India, with offices in New York, London, and Singapore.
+
+PRODUCTS & SERVICES
+-------------------
+1. CloudSync Pro
+   - Cloud-based document management platform
+   - Supports real-time collaboration for up to 500 users
+   - Pricing: $49/month per team (up to 10 users), $199/month for enterprise
+   - Integrates with Google Drive, OneDrive, and Dropbox
+
+2. DataGuard Analytics
+   - AI-powered data analytics and reporting tool
+   - Real-time dashboards and predictive analytics
+   - Pricing: $299/month for up to 50GB data processing
+   - Supports SQL, Python, and no-code interfaces
+
+3. SecureVault
+   - Enterprise-grade encryption and data security
+   - Compliant with GDPR, HIPAA, and ISO 27001
+   - Pricing: Custom enterprise pricing
+
+HR POLICIES
+-----------
+Leave Policy:
+- Annual Leave: 18 days per year
+- Sick Leave: 12 days per year
+- Maternity Leave: 26 weeks (paid)
+- Paternity Leave: 4 weeks (paid)
+- Public Holidays: As per local government calendar
+
+Work Hours:
+- Standard: 9 AM to 6 PM, Monday to Friday
+- Flexible hours available with manager approval
+- Remote work: Up to 3 days per week for eligible roles
+
+Performance Reviews:
+- Conducted every 6 months (March and September)
+- Based on OKRs, peer feedback, and manager assessment
+- Increments announced in April each year
+
+TECHNICAL SUPPORT
+-----------------
+Support Tiers:
+- Basic: Email support, response within 48 hours
+- Standard: Email + Chat, response within 24 hours
+- Premium: 24/7 Phone + Email + Chat, response within 2 hours
+
+Common Issues & Solutions:
+- Login problems: Clear browser cache or use incognito mode
+- Sync issues: Check internet connection and re-authenticate
+- Slow performance: Ensure browser is updated to latest version
+
+Contact:
+- Email: support@techcorp.com
+- Phone: +91-40-1234-5678
+- Portal: help.techcorp.com
+
+FINANCIAL SUMMARY (FY 2024)
+----------------------------
+- Annual Revenue: $42 million USD
+- YoY Growth: 28%
+- Net Profit Margin: 14%
+- Headcount: 650 employees
+- R&D Investment: $8 million (19% of revenue)
+- Major markets: India (45%), North America (35%), Europe (20%)
+
+ONBOARDING CHECKLIST (New Employees)
+--------------------------------------
+Week 1:
+- [ ] Complete ID verification and background check
+- [ ] Set up company email and Slack account
+- [ ] Attend orientation session (Day 1, 10 AM)
+- [ ] Complete mandatory compliance training (POSH, Data Security)
+
+Week 2:
+- [ ] Shadow your team lead for 3 days
+- [ ] Complete product training on assigned product line
+- [ ] Set up development environment (for engineers)
+- [ ] Meet with HR for benefits enrollment
+
+Month 1 Goal:
+- Submit first project deliverable or complete assigned training module
+- Attend all-hands company meeting
+- Complete 30-60-90 day plan with your manager
